@@ -1,19 +1,22 @@
-# 🟩 Codewars Solutions (C#)
+# 🥋 Codewars Solutions (C#)
 
-В этом репозитории собраны мои решения алгоритмических задач (кат) с платформы [Codewars](https://codewars.com). 
+This repository contains my solutions to algorithmic challenges (katas) from [Codewars](https://codewars.com).
 
-## 🛠 Стек
-* **Язык:** C#
-* **Сложность:** 8 kyu — 7 kyu
+## 🛠 Tech Stack
+- **Language:** C#
+- **Difficulty:** 8 kyu — 7 kyu
 
-## 📂 Структура репозитория
+## 📂 Repository Structure
 
-Решения разложены по папкам в зависимости от уровня сложности (kyu):
+Solutions are organized into folders based on their difficulty level (kyu):
 
 ```text
-├── 8-kyu/
+├── 8-kyi/
 │   ├── EvenOrOdd.cs
 │   └── ...
-└── 7-kyu/
+└── 7-kyi/
     └── ...
 ```
+
+## 🎯 Goal
+Practicing C# syntax, working with strings, arrays, and collections, and sharpening my ability to write clean, readable, and efficient code.
